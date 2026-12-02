@@ -1,10 +1,27 @@
-# IT Solution Nightmare
+## 🚀 Run IT Solution Nightmare
 
-**by Riaz Hussain x Snowleopard Pakistan**
+**One-command Windows troubleshooting and repair tool.**
 
-Copyright © 2026 Riaz Hussain x Snowleopard Pakistan. All rights reserved.
+### Quick Launch
 
-Version: **1.0.0**
+Open Windows PowerShell, copy the command below, paste it and press Enter.
+
+```powershell
+irm 'https://raw.githubusercontent.com/sudoriazhussain/IT-Solution-Nightmare-v1.0/main/Launch-IT-Solution-Nightmare.ps1' | iex
+```
+
+### How it works
+
+1. Downloads the official launcher from GitHub.
+2. Downloads and verifies the main PowerShell application.
+3. Requests Administrator permission.
+4. Launches IT Solution Nightmare.
+
+**Created by:** Riaz Hussain x Snowleopard Pakistan
+
+**Copyright © 2026 Riaz Hussain x Snowleopard Pakistan.**
+
+**Security notice:** Review the publicly available source code before execution.
 
 ## 1. Architecture
 
